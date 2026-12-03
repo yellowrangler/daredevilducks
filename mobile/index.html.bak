@@ -153,7 +153,7 @@
         
 
         
-        <!-- 
+        
         <article style="margin-bottom:25px;">
             <a id="letitsnow" name="letitsnow" href="" ng-click="letItSnow()">
                 <img ng-src="{{isSnowing == 0 && '../img/xmastree.png' || '../img/xmasstreeStopNew.png'}}"  style="height:60px;text-align:center;" alt="Go Snow!"> 
@@ -162,7 +162,7 @@
             <div style="display:block;" class="ddd-footer-text-green" id="letitsnowtext">
             </div>
         </article>    
-        -->
+       
         
        <!-- 
        <article>
@@ -191,11 +191,13 @@
         -->  
        
     
-        <article style="margin-bottom:25px;">
+       <!--  
+       <article style="margin-bottom:25px;">
             <a id="showpicture" name="showpicture" href="" ng-click="showPicture('Let us give Thanks for all that we have!','Thanksgiving-HomeScreen-2026B.png')">
                 <img ng-src='../img/Thanksgiving-HomeScreen-2026B.png'  style="height:100px;text-align:center;" alt="Let us give Thanks for all that we have!"> 
             </a>
-        </article>
+        </article> 
+        -->
 
 
         <!-- 
@@ -215,11 +217,11 @@
         </article> 
         -->
 
-        <!-- <article style="margin-bottom:25px;">
-            <a id="showpicture" name="showpicture" href="" ng-click="showPicture('Merry Christmas to All!','Christmas-HomeScrn-2026.png')">
-                <img ng-src='../img/Christmas-HomeScrn-2026.png'  style="height:100px;text-align:center;" alt="Happy New Year!"> 
+        <article style="margin-bottom:25px;">
+            <a id="showpicture" name="showpicture" href="" ng-click="showPicture('Merry Christmas to All!','Christmas-HomeScrn-2026B.png')">
+                <img ng-src='../img/Christmas-HomeScrn-2026B.png'  style="height:100px;text-align:center;" alt="Happy New Year!"> 
             </a>
-        </article>  --> 
+        </article>  
         
 
         
