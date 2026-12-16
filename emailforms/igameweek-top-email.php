@@ -2,47 +2,49 @@
 
 $emailtopwriteup = "
 <p>
-In the <span style='font-weight:bold; color:#228b22;'>Thursday night</span> game the <span style='color:#1280D6;font-weight:900;'>Chiefs</span> beat the <span style='color:#1280D6;font-weight:900;'>Rams</span> in Los Angeles!
+In the <span style='font-weight:bold; color:#228b22;'>Thursday night</span> game the <span style='color:#1280D6;font-weight:900;'>Vikings</span> beat the <span style='color:#1280D6;font-weight:900;'>Patriots</span> in New England!
 </p>
 
 <p>
 In <span style='font-weight:bold; color:#228b22;'>Sundays</span> games the 
-  <span style='color:#1280D6;font-weight:900;'>Lions</span> beat the <span style='color:#1280D6;font-weight:900;'>Falcons</span> in Atlanta!
+  <span style='color:#1280D6;font-weight:900;'>Panthers</span> crushed the <span style='color:#1280D6;font-weight:900;'>Saints</span>!
 
-  The <span style='color:#1280D6;font-weight:900;'>Bears</span> spanked the <span style='color:#1280D6;font-weight:900;'>Jaguars</span>. 
+  The <span style='color:#1280D6;font-weight:900;'>Browns</span> beat the <span style='color:#1280D6;font-weight:900;'>Falcons</span>. 
 
-  The <span style='color:#1280D6;font-weight:900;'>Browns</span> upset the <span style='color:#1280D6;font-weight:900;'>Bengals</span>. 
+  The <span style='color:#1280D6;font-weight:900;'>Lions</span> edged past the <span style='color:#1280D6;font-weight:900;'>Titans</span>. 
 </p> 
 
 <p>
-The <span style='color:#1280D6;font-weight:900;'>Packers</span> beat the <span style='color:#1280D6;font-weight:900;'>Saints</span> in New Orleans! 
+The <span style='color:#1280D6;font-weight:900;'>Bears</span> beat the <span style='color:#1280D6;font-weight:900;'>Dolphins</span> in Miami! 
 
-The <span style='color:#1280D6;font-weight:900;'>49ers</span> beat the <span style='color:#1280D6;font-weight:900;'>Giants</span> in New York!
+In one of the more entertaining games the <span style='color:#1280D6;font-weight:900;'>Broncos</span> beat the <span style='color:#1280D6;font-weight:900;'>Jets</span> in New York!
 
-The <span style='color:#1280D6;font-weight:900;'>Titans</span> beat the <span style='color:#1280D6;font-weight:900;'>Commanders</span>. 
+The <span style='color:#1280D6;font-weight:900;'>Colts</span> beat the <span style='color:#1280D6;font-weight:900;'>Eagles</span> in Philadelphia! 
 
-The <span style='color:#1280D6;font-weight:900;'>Buccaneers</span> whumped the hopeless <span style='color:#1280D6;font-weight:900;'>Chargers</span> in LA!
+The <span style='color:#1280D6;font-weight:900;'>Buccaneers</span> rallied to beat the <span style='color:#1280D6;font-weight:900;'>Ravens</span> in Baltimore!
 </p> 
 
 <p>
-The <span style='color:#1280D6;font-weight:900;'>Cardinals</span> eked out a last second win over <span style='color:#1280D6;font-weight:900;'>Eagles</span>.
+The <span style='color:#1280D6;font-weight:900;'>Commanders</span> beat the <span style='color:#1280D6;font-weight:900;'>Texans</span>.
 
-The <span style='color:#1280D6;font-weight:900;'>Broncos</span> stampeded the <span style='color:#1280D6;font-weight:900;'>Dolphins</span>.
+The <span style='color:#1280D6;font-weight:900;'>Chargers</span> got only their second win over the <span style='color:#1280D6;font-weight:900;'>Raiders</span>.
 
-The <span style='color:#1280D6;font-weight:900;'>Vikings</span> beat the <span style='color:#1280D6;font-weight:900;'>Panthers</span>.
+The <span style='color:#1280D6;font-weight:900;'>Bengals</span> handed the  <span style='color:#1280D6;font-weight:900;'>Chiefs</span> their fourth loss!
 </p>
 
 <p>
-The <span style='color:#1280D6;font-weight:900;'>Patriots</span> beat the <span style='color:#1280D6;font-weight:900;'>Bills</span> in the game of the week. This game featured a real head scratcher. The <span style='color:#1280D6;font-weight:900;'>Bills</span> had 4th down on the 1 yard line with less then 2 minutes in the game behind by 2 points. A field goal would probably have won the game. But the <span style='color:#1280D6;font-weight:900;'>Bills</span> tried a quarterback sneak. You guessed it - it failed.  The best part is that the coach later claimed that analytics gave him this action! And that if the situation were to come up again, he would do the same thing! You can't make this stuff up! Thank goodness we have AI to save us from ourselves. Ya.
+The <span style='color:#1280D6;font-weight:900;'>Seahawks</span> decisively beat the <span style='color:#1280D6;font-weight:900;'>Giants</span>.
+
+The <span style='color:#1280D6;font-weight:900;'>49ers</span> beat the fading <span style='color:#1280D6;font-weight:900;'>Rams</span>.
 </p> 
 
 <p>
-In the <span style='font-weight:bold; color:#228b22;'>Sunday night</span> game the <span style='color:#1280D6;font-weight:900;'>Steelers</span> beat the <span style='color:#1280D6;font-weight:900;'>Texans</span>.
+In the <span style='font-weight:bold; color:#228b22;'>Sunday night</span> game the <span style='color:#1280D6;font-weight:900;'>Bills</span> beat the <span style='color:#1280D6;font-weight:900;'>Packers</span> in Green Bay!
 </p> 
 
 
 <p>
-In the <span style='font-weight:bold; color:#228b22;'>Monday night </span> game the <span style='color:#1280D6;font-weight:900;'>Seahawks</span> decisively handled the <span style='color:#1280D6;font-weight:900;'>Cowboys </span>!
+In the <span style='font-weight:bold; color:#228b22;'>Monday night </span> game the <span style='color:#1280D6;font-weight:900;'>Jaguars</span> put a major hurt on the <span style='color:#1280D6;font-weight:900;'>Steelers</span>.
 </p> 
 
 <p>
