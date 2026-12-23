@@ -2,54 +2,59 @@
 
 $emailtopwriteup = "
 <p>
-In the <span style='font-weight:bold; color:#228b22;'>Thursday night</span> game the <span style='color:#1280D6;font-weight:900;'>Vikings</span> beat the <span style='color:#1280D6;font-weight:900;'>Patriots</span> in New England!
+In the <span style='font-weight:bold; color:#228b22;'>Thursday night</span> game the <span style='color:#1280D6;font-weight:900;'>49ers</span> beat the <span style='color:#1280D6;font-weight:900;'>Chargers</span> in Los Angeles!
+</p>
+
+<p>
+In <span style='font-weight:bold; color:#228b22;'>Saturday</span> nights games the 
+  <span style='color:#1280D6;font-weight:900;'>Seahawks</span> beat the <span style='color:#1280D6;font-weight:900;'>Eagles</span>.
+
+  The <span style='color:#1280D6;font-weight:900;'>Bills</span> beat the <span style='color:#1280D6;font-weight:900;'>Bears</span> in a highly competitive affair!
 </p>
 
 <p>
 In <span style='font-weight:bold; color:#228b22;'>Sundays</span> games the 
-  <span style='color:#1280D6;font-weight:900;'>Panthers</span> crushed the <span style='color:#1280D6;font-weight:900;'>Saints</span>!
+  <span style='color:#1280D6;font-weight:900;'>Panthers</span> decisively beat the <span style='color:#1280D6;font-weight:900;'>Bengals</span>!
 
-  The <span style='color:#1280D6;font-weight:900;'>Browns</span> beat the <span style='color:#1280D6;font-weight:900;'>Falcons</span>. 
+  The <span style='color:#1280D6;font-weight:900;'>Packers</span> crushed the <span style='color:#1280D6;font-weight:900;'>Dolphins</span>. 
 
-  The <span style='color:#1280D6;font-weight:900;'>Lions</span> edged past the <span style='color:#1280D6;font-weight:900;'>Titans</span>. 
+  The <span style='color:#1280D6;font-weight:900;'>Jaguars</span> beat the <span style='color:#1280D6;font-weight:900;'>Texans</span> in Houston! 
 </p> 
 
 <p>
-The <span style='color:#1280D6;font-weight:900;'>Bears</span> beat the <span style='color:#1280D6;font-weight:900;'>Dolphins</span> in Miami! 
+The <span style='color:#1280D6;font-weight:900;'>Giants</span> beat the <span style='color:#1280D6;font-weight:900;'>Browns</span>! 
 
-In one of the more entertaining games the <span style='color:#1280D6;font-weight:900;'>Broncos</span> beat the <span style='color:#1280D6;font-weight:900;'>Jets</span> in New York!
+The <span style='color:#1280D6;font-weight:900;'>Titans</span> beat the <span style='color:#1280D6;font-weight:900;'>Colts</span>.
 
-The <span style='color:#1280D6;font-weight:900;'>Colts</span> beat the <span style='color:#1280D6;font-weight:900;'>Eagles</span> in Philadelphia! 
+The <span style='color:#1280D6;font-weight:900;'>Steelers</span> and the <span style='color:#1280D6;font-weight:900;'>Ravens</span> finished in a tie! 
 
-The <span style='color:#1280D6;font-weight:900;'>Buccaneers</span> rallied to beat the <span style='color:#1280D6;font-weight:900;'>Ravens</span> in Baltimore!
+The <span style='color:#1280D6;font-weight:900;'>Saints</span> beat the last rites out of the <span style='color:#1280D6;font-weight:900;'>Buccaneers</span> in Tampa!
 </p> 
 
 <p>
-The <span style='color:#1280D6;font-weight:900;'>Commanders</span> beat the <span style='color:#1280D6;font-weight:900;'>Texans</span>.
+The <span style='color:#1280D6;font-weight:900;'>Falcons</span> beat the <span style='color:#1280D6;font-weight:900;'>Commanders</span> in the final seconds of a game complete with a two point final conversion to win!
 
-The <span style='color:#1280D6;font-weight:900;'>Chargers</span> got only their second win over the <span style='color:#1280D6;font-weight:900;'>Raiders</span>.
-
-The <span style='color:#1280D6;font-weight:900;'>Bengals</span> handed the  <span style='color:#1280D6;font-weight:900;'>Chiefs</span> their fourth loss!
+The <span style='color:#1280D6;font-weight:900;'>Jets</span> spanked the  <span style='color:#1280D6;font-weight:900;'>Cardinals</span> in Arizona!
 </p>
 
 <p>
-The <span style='color:#1280D6;font-weight:900;'>Seahawks</span> decisively beat the <span style='color:#1280D6;font-weight:900;'>Giants</span>.
+The <span style='color:#1280D6;font-weight:900;'>Broncos</span> eked out the <span style='color:#1280D6;font-weight:900;'>Raiders</span> by one point in Los Vegas!
 
-The <span style='color:#1280D6;font-weight:900;'>49ers</span> beat the fading <span style='color:#1280D6;font-weight:900;'>Rams</span>.
+The <span style='color:#1280D6;font-weight:900;'>Rams</span> beat the fading <span style='color:#1280D6;font-weight:900;'>Cowboys</span>!
 </p> 
 
 <p>
-In the <span style='font-weight:bold; color:#228b22;'>Sunday night</span> game the <span style='color:#1280D6;font-weight:900;'>Bills</span> beat the <span style='color:#1280D6;font-weight:900;'>Packers</span> in Green Bay!
+In the <span style='font-weight:bold; color:#228b22;'>Sunday night</span> game the <span style='color:#1280D6;font-weight:900;'>Lions</span> beat the <span style='color:#1280D6;font-weight:900;'>Vikings</span> in Minnesota!
 </p> 
 
 
 <p>
-In the <span style='font-weight:bold; color:#228b22;'>Monday night </span> game the <span style='color:#1280D6;font-weight:900;'>Jaguars</span> put a major hurt on the <span style='color:#1280D6;font-weight:900;'>Steelers</span>.
+In the <span style='font-weight:bold; color:#228b22;'>Monday night </span> game the <span style='color:#1280D6;font-weight:900;'>Patriots</span> beat the <span style='color:#1280D6;font-weight:900;'>Chiefs</span> with a frantic comeback in Kansas City!
 </p> 
 
 <p>
   All in all a superb week of football!
-</p>         
+</p>          
 
 <p>
   Don't dispare if you not doing as well as you like! Remember that there is still plenty of the season to go!  
