@@ -493,7 +493,7 @@ controllers.homeController = function ($scope, $http, $location, $window, $route
       // 
       // if set to 1 show playoff status
       // 
-      $scope.current.playoffoptics = 1;
+      $scope.current.playoffoptics = 0;
 
       var season = $scope.current.season;
 
